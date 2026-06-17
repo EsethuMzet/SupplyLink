@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPPLYLink</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header class="navbar">
+    <div class="logo">
+        <img src="pictures/logo.png" alt="SupplyLink Logo">
+        <span>SupplyLink</span>
+    </div>
+    <!-- Navigation Links -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Shop</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+    <div class="logo">
+    <a href="account.html">
+        <img src="pictures/account.png" alt="Account">
+    </a>
+    </div>
+    </header>
+
+    <div class="page">
+    <div class="form-card">
+ 
+      <div class="form-header">
+        <h1>Create an account</h1>
+        <p>Join as a supplier or vendor to get started</p>
+      </div>
+ 
+      <div class="toggle-wrap">
+        <button class="toggle-btn active" id="btn-supplier">Supplier</button>
+        <button class="toggle-btn" id="btn-vendor">Vendor</button>
+      </div>
+ 
+      <div class="success-msg" id="success-msg">
+        Account created successfully! Redirecting...
+      </div>
+ 
+      <form id="signup-form" novalidate>
+ 
+        <!-- Business Info -->
+        <div class="form-section">
+          <div class="section-label">Business information</div>
+ 
+          <div class="field">
+            <label>Business name <span>*</span></label>
+            <input type="text" id="business-name" placeholder="e.g. FruitMart Ltd." />
+            <div class="err-msg" id="err-business-name">Please enter your business name.</div>
+          </div>
+ 
+          <div class="row">
+            <div class="field">
+              <label>Industry <span>*</span></label>
+              <select id="industry">
+                <option value="">Select industry</option>
+                <option>Farming</option>
+                <option>wholesaler</option>
+                <option>Retail</option>
+                <option>Other</option>
+              </select>
+              <div class="err-msg" id="err-industry">Please select an industry.</div>
+            </div>
+            <div class="field">
+              <label>Country <span>*</span></label>
+              <select id="country">
+                <option value="">Select country</option>
+                <option>South Africa</option>
+                <option>United States</option>
+                <option>United Kingdom</option>
+                <option>Nigeria</option>
+                <option>Kenya</option>
+                <option>Other</option>
+              </select>
+              <div class="err-msg" id="err-country">Please select a country.</div>
+            </div>
+          </div>
+ 
+          <!-- Supplier-only field -->
+          <div class="field supplier-only">
+            <label>Products / services you supply <span>*</span></label>
+            <textarea id="products-supplied" placeholder="e.g. fruits, vegetables, dairy..."></textarea>
+          </div>
+ 
+          <!-- Vendor-only field -->
+          <div class="field vendor-only">
+            <label>What are you looking to source? <span>*</span></label>
+            <textarea id="products-needed" placeholder="e.g. Bulk goods, refreshments..."></textarea>
+          </div>
+ 
+        </div>
+ 
+        <div class="divider"></div>
+ 
+        <!-- Contact Info -->
+        <div class="form-section">
+          <div class="section-label">Contact details</div>
+ 
+          <div class="row">
+            <div class="field">
+              <label>First name <span>*</span></label>
+              <input type="text" id="first-name" placeholder="John" />
+              <div class="err-msg" id="err-first-name">Required.</div>
+            </div>
+            <div class="field">
+              <label>Last name <span>*</span></label>
+              <input type="text" id="last-name" placeholder="Smith" />
+              <div class="err-msg" id="err-last-name">Required.</div>
+            </div>
+          </div>
+ 
+          <div class="field">
+            <label>Email address <span>*</span></label>
+            <input type="email" id="email" placeholder="you@company.com" />
+            <div class="err-msg" id="err-email">Please enter a valid email.</div>
+          </div>
+ 
+          <div class="field">
+            <label>Phone number</label>
+            <input type="tel" id="phone" placeholder="+27 71 000 0000" />
+          </div>
+        </div>
+ 
+        <div class="divider"></div>
+ 
+        <!-- Account Security -->
+        <div class="form-section">
+          <div class="section-label">Account security</div>
+ 
+          <div class="field">
+            <label>Password <span>*</span></label>
+            <input type="password" id="password" placeholder="At least 8 characters" />
+            <div class="err-msg" id="err-password">Password must be at least 8 characters.</div>
+          </div>
+ 
+          <div class="field">
+            <label>Confirm password <span>*</span></label>
+            <input type="password" id="confirm-password" placeholder="Repeat password" />
+            <div class="err-msg" id="err-confirm-password">Passwords do not match.</div>
+          </div>
+        </div>
+ 
+        <div class="checkbox-field">
+          <input type="checkbox" id="terms" />
+          <label for="terms">I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></label>
+        </div>
+ 
+        <button type="submit" class="btn-submit" id="submit-btn">Create account</button>
+ 
+        <p class="login-link">Already have an account? <a href="account.html">Log in</a></p>
+ 
+      </form>
+    </div>
+  </div>
+<script src="register.js"></script>
+</body>
+</html>

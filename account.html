@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPPLYLink</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header class="navbar">
+    <div class="logo">
+        <img src="pictures/logo.png" alt="SupplyLink Logo">
+        <span>SupplyLink</span>
+    </div>
+    <!-- Navigation Links -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Shop</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+    <div class="logo">
+    <a href="account.html">
+        <img src="pictures/account.png" alt="Account">
+    </a>
+    </div>
+    </header>
+
+    <section class="account-section">
+        <h1>Supplier Account</h1>
+        <p>Welcome to your dashboard.</p>
+        
+    </section>
+
+   <main>
+        <div class="page-header">
+            <div>
+                <h1>Dashboard</h1>
+                <p>Welcome back</p>
+            </div>
+            <button class="btn btn-primary">+ Add Product</button>
+        </div>
+ 
+        <div class="metrics">
+            <div class="metric">
+                <div class="metric-label">Total Revenue</div>
+                <div class="metric-value">$0</div>
+                <div class="metric-delta">Just getting started</div>
+            </div>
+            <div class="metric">
+                <div class="metric-label">Active Orders</div>
+                <div class="metric-value">0</div>
+                <div class="metric-delta">No orders yet</div>
+            </div>
+            <div class="metric">
+                <div class="metric-label">Connected Vendors</div>
+                <div class="metric-value">0</div>
+                <div class="metric-delta">Start connecting</div>
+            </div>
+        </div>
+ 
+        <div class="section">
+            <div class="section-title">Recent Orders</div>
+            <div class="card">
+                <table id="orders-table">
+                    <thead>
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Vendor</th>
+                            <th>Product</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="5" style="text-align:center; color:#7a7870; padding:1.5rem;">
+                                No orders yet — they will appear here once activity begins.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+ 
+        <div class="section">
+            <div class="section-title">Inventory</div>
+            <div class="card">
+                <table id="inventory-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>SKU</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td colspan="4" style="text-align:center; color:#7a7870; padding:1.5rem;">
+                                No items listed yet.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+ 
+        <div class="section">
+            <div class="section-title">Profile</div>
+            <div class="card">
+                <div class="profile-grid">
+                    <div class="profile-field"><label>Business Name</label><span>—</span></div>
+                    <div class="profile-field"><label>Industry</label><span>—</span></div>
+                    <div class="profile-field"><label>Country</label><span>—</span></div>
+                    <div class="profile-field"><label>Member Since</label><span>—</span></div>
+                    <div class="profile-field"><label>Email</label><span>—</span></div>
+                    <div class="profile-field"><label>Details</label><span>—</span></div>
+                </div>
+            </div>
+        </div>
+ 
+    </main>
+ 
+    <script src="account.js"></script>
+</body>
+</html>  
+
+    

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPPLYLink</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header class="navbar">
+    <div class="logo">
+        <img src="pictures/logo.png" alt="SupplyLink Logo">
+        <span>SupplyLink</span>
+    </div>
+    <!-- Navigation Links -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Shop</a>
+        <a href="cart.html">Cart</a>
+    </nav>
+    <div class="logo">
+    <a href="account.html">
+        <img src="pictures/account.png" alt="Account">
+    </a>
+    </div>
+    </header>
+
+  <main>
+        <div class="page-header">
+            <div>
+                <h1>Your Cart</h1>
+                <p>Review your items before checkout</p>
+            </div>
+            <a href="categories.html" class="btn">+ Add More</a>
+        </div>
+ 
+        <!-- Cart items will be injected here -->
+        <div id="cart-items"></div>
+ 
+        <!-- Order summary -->
+        <div id="cart-summary" style="display:none;" class="section">
+            <div class="card" style="padding: 1.25rem;">
+                <div class="section-title">Order Summary</div>
+                <div style="display:flex; justify-content:space-between; margin-bottom: 8px; font-size:14px;">
+                    <span>Subtotal</span>
+                    <span id="subtotal">R0</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; margin-bottom: 16px; font-size:14px; color:#7a7870;">
+                    <span>Shipping</span>
+                    <span>Calculated at checkout</span>
+                </div>
+                <button class="btn btn-primary" style="width:100%;" onclick="window.location.href='checkout.html'">
+                    Proceed to Checkout
+                </button>
+                
+            </div>
+        </div>
+ 
+        <div id="split-orders"></div>
+        <button class="btn" id="clear-splits" style="width:100%; margin-top:8px; color:#b91c1c; border-color:#fecaca;">
+        Cancel All Splits
+        </button>
+
+    </main>
+ 
+    <script src="cart.js"></script>
+</body>
+</html>  

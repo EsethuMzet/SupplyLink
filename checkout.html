@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUPPLYLink - Checkout</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+ 
+    <header class="navbar">
+        <div class="logo">
+            <img src="pictures/logo.png" alt="SupplyLink Logo">
+            <span>SupplyLink</span>
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="categories.html">Shop</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+        <div class="logo">
+    <a href="account.html">
+        <img src="pictures/account.png" alt="Account">
+    </a>
+    </div>
+    </header>
+ 
+    <main>
+        <div class="page-header">
+            <div>
+                <h1>Checkout</h1>
+                <p>Review your order and complete payment</p>
+            </div>
+        </div>
+ 
+        <!-- Order Summary -->
+        <div class="section">
+            <div class="section-title">Order Summary</div>
+            <div class="card">
+                <div id="checkout-items"></div>
+                <div style="display:flex; justify-content:space-between; align-items:center; padding:14px 16px; border-top:2px solid #e2e0d8;">
+                    <span style="font-size:15px; font-weight:600;">Total</span>
+                    <span style="font-size:18px; font-weight:800; color:#1a5cff;" id="checkout-total">R0</span>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- Delivery Info -->
+        <div class="section">
+            <div class="section-title">Delivery Information</div>
+            <div class="card" style="padding:1.25rem;">
+                <div id="delivery-info">
+                    <p style="font-size:13px; color:#7a7870;">Loading your details...</p>
+                </div>
+            </div>
+        </div>
+ 
+        <!-- Yoco Payment Form -->
+        <div class="section">
+            <div class="section-title">Payment</div>
+            <div class="card" style="padding:1.25rem;">
+ 
+                <!-- Yoco branding bar -->
+                <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:1.25rem;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                        <div style="background:#0052cc; border-radius:6px; padding:4px 10px;">
+                            <span style="color:white; font-weight:800; font-size:13px; letter-spacing:0.05em;">YOCO</span>
+                        </div>
+                        <span style="font-size:12px; color:#7a7870;">Secured by Yoco</span>
+                    </div>
+                    <div style="display:flex; gap:6px;">
+                        <div style="background:#f4f3ef; border-radius:4px; padding:3px 8px; font-size:11px; font-weight:600; color:#7a7870;">VISA</div>
+                        <div style="background:#f4f3ef; border-radius:4px; padding:3px 8px; font-size:11px; font-weight:600; color:#7a7870;">MC</div>
+                        <div style="background:#f4f3ef; border-radius:4px; padding:3px 8px; font-size:11px; font-weight:600; color:#7a7870;">AMEX</div>
+                    </div>
+                </div>
+ 
+                <!-- Card number -->
+                <div class="field" style="margin-bottom:12px;">
+                    <label style="display:block; font-size:13px; font-weight:600; margin-bottom:5px;">Card Number</label>
+                    <input type="text" id="card-number" placeholder="0000 0000 0000 0000" maxlength="19"
+                        style="width:100%; font-family:'Poppins',sans-serif; font-size:14px; padding:10px 12px; border:1px solid #e2e0d8; border-radius:8px; outline:none;"
+                    />
+                    <div style="font-size:11px; color:#b91c1c; display:none; margin-top:4px;" id="err-card">Please enter a valid 16-digit card number.</div>
+                </div>
+ 
+                <!-- Name on card -->
+                <div class="field" style="margin-bottom:12px;">
+                    <label style="display:block; font-size:13px; font-weight:600; margin-bottom:5px;">Name on Card</label>
+                    <input type="text" id="card-name" placeholder="John Smith"
+                        style="width:100%; font-family:'Poppins',sans-serif; font-size:14px; padding:10px 12px; border:1px solid #e2e0d8; border-radius:8px; outline:none;"
+                    />
+                    <div style="font-size:11px; color:#b91c1c; display:none; margin-top:4px;" id="err-name">Please enter the name on your card.</div>
+                </div>
+ 
+                <!-- Expiry + CVV -->
+                <div style="display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px;">
+                    <div class="field">
+                        <label style="display:block; font-size:13px; font-weight:600; margin-bottom:5px;">Expiry Date</label>
+                        <input type="text" id="card-expiry" placeholder="MM / YY" maxlength="7"
+                            style="width:100%; font-family:'Poppins',sans-serif; font-size:14px; padding:10px 12px; border:1px solid #e2e0d8; border-radius:8px; outline:none;"
+                        />
+                        <div style="font-size:11px; color:#b91c1c; display:none; margin-top:4px;" id="err-expiry">Invalid expiry.</div>
+                    </div>
+                    <div class="field">
+                        <label style="display:block; font-size:13px; font-weight:600; margin-bottom:5px;">CVV</label>
+                        <input type="password" id="card-cvv" placeholder="•••" maxlength="4"
+                            style="width:100%; font-family:'Poppins',sans-serif; font-size:14px; padding:10px 12px; border:1px solid #e2e0d8; border-radius:8px; outline:none;"
+                        />
+                        <div style="font-size:11px; color:#b91c1c; display:none; margin-top:4px;" id="err-cvv">Invalid CVV.</div>
+                    </div>
+                </div>
+ 
+                <p style="font-size:11px; color:#7a7870; margin-bottom:1rem;">
+                    🔒 Your card details are encrypted and never stored.
+                </p>
+ 
+                <button class="btn btn-primary" id="pay-btn" style="width:100%; font-size:15px; padding:12px;">
+                    Pay <span id="pay-amount">R0</span>
+                </button>
+ 
+            </div>
+        </div>
+ 
+        <!-- Processing overlay -->
+        <div id="processing-banner" style="display:none;" class="section">
+            <div class="card" style="padding:2rem; text-align:center; background:#e8eeff; border-color:#c7d7ff;">
+                <p style="font-size:15px; font-weight:600; color:#1a5cff; margin-bottom:8px;">Processing payment...</p>
+                <p style="font-size:13px; color:#7a7870;">Please do not close this page.</p>
+            </div>
+        </div>
+ 
+        <!-- Success Message -->
+        <div id="success-banner" style="display:none;" class="section">
+            <div class="card" style="padding:2rem; background:#dcfce7; border-color:#bbf7d0; text-align:center;">
+                <div style="font-size:40px; margin-bottom:12px;">✓</div>
+                <h2 style="color:#15803d; font-size:20px; margin-bottom:8px;">Payment Successful!</h2>
+                <p style="font-size:13px; color:#15803d; margin-bottom:4px;">
+                    Your order <strong id="success-ref"></strong> has been confirmed.
+                </p>
+                <p style="font-size:13px; color:#15803d; margin-bottom:1.25rem;">
+                    A confirmation will be sent to your email.
+                </p>
+                <a href="index.html" class="btn btn-primary" style="display:inline-block;">
+                    Back to Home
+                </a>
+            </div>
+        </div>
+ 
+        <div class="section">
+            <a href="cart.html" class="btn" style="display:inline-block;">← Back to Cart</a>
+        </div>
+ 
+    </main>
+ 
+    <script src="checkout.js"></script>
+</body>
+</html>
